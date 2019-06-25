@@ -39,7 +39,7 @@ $ cargo install --path .
 
 ``` sh
 $ cd your_crate
-$ cargo c install --prefix=/usr
+$ cargo-c install --prefix=/usr
 ```
 
 You will have:
